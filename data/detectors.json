@@ -1,0 +1,644 @@
+[
+ {
+  "detector_id": "5738",
+  "detector_type": "CURRUX",
+  "detector_status": "OK",
+  "detector_direction": "SOUTHBOUND",
+  "detector_movement": "LEFT TURN, THRU / RIGHT TURN, THRU ONLY",
+  "location_name": " 38TH ST / LAMAR BLVD",
+  "atd_location_id": "LOC16-000510",
+  "signal_id": "103",
+  "created_date": "2017-09-11T00:00:00.000",
+  "modified_date": "2025-09-04T18:46:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.74305,
+    30.305197
+   ]
+  }
+ },
+ {
+  "detector_id": "4999",
+  "detector_type": "CURRUX",
+  "detector_status": "OK",
+  "detector_direction": "EASTBOUND",
+  "detector_movement": "BICYCLE, LEFT TURN, RIGHT TURN, THRU ONLY",
+  "location_name": " 38TH ST / LAMAR BLVD",
+  "atd_location_id": "LOC16-000510",
+  "signal_id": "103",
+  "created_date": "2017-06-15T00:00:00.000",
+  "modified_date": "2025-07-06T18:18:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.74305,
+    30.305197
+   ]
+  }
+ },
+ {
+  "detector_id": "8974",
+  "detector_type": "CURRUX",
+  "detector_status": "OK",
+  "detector_direction": "WESTBOUND",
+  "detector_movement": "BICYCLE, LEFT TURN, THRU ONLY",
+  "location_name": " 38TH ST / LAMAR BLVD",
+  "atd_location_id": "LOC16-000510",
+  "signal_id": "103",
+  "created_date": "2024-07-17T00:00:00.000",
+  "modified_date": "2025-09-04T18:46:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.74305,
+    30.305197
+   ]
+  }
+ },
+ {
+  "detector_id": "8973",
+  "detector_type": "CURRUX",
+  "detector_status": "OK",
+  "detector_direction": "NORTHBOUND",
+  "detector_movement": "LEFT TURN, THRU ONLY",
+  "location_name": " 38TH ST / LAMAR BLVD",
+  "atd_location_id": "LOC16-000510",
+  "signal_id": "103",
+  "created_date": "2024-07-17T00:00:00.000",
+  "modified_date": "2025-09-04T18:46:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.74305,
+    30.305197
+   ]
+  }
+ },
+ {
+  "detector_id": "5750",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "NORTHBOUND",
+  "detector_movement": "LEFT TURN, THRU / RIGHT TURN, THRU ONLY",
+  "location_name": " LAMAR BLVD / 24TH ST",
+  "atd_location_id": "LOC16-000535",
+  "signal_id": "108",
+  "created_date": "2017-09-11T00:00:00.000",
+  "modified_date": "2026-06-04T14:16:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.75277,
+    30.288534
+   ]
+  }
+ },
+ {
+  "detector_id": "5747",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "WESTBOUND",
+  "detector_movement": "LEFT TURN, THRU / RIGHT TURN",
+  "location_name": " LAMAR BLVD / 24TH ST",
+  "atd_location_id": "LOC16-000535",
+  "signal_id": "108",
+  "created_date": "2017-09-11T00:00:00.000",
+  "modified_date": "2026-04-02T17:49:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.75277,
+    30.288534
+   ]
+  }
+ },
+ {
+  "detector_id": "5749",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "SOUTHBOUND",
+  "detector_movement": "LEFT TURN, THRU / RIGHT TURN",
+  "location_name": " LAMAR BLVD / 24TH ST",
+  "atd_location_id": "LOC16-000535",
+  "signal_id": "108",
+  "created_date": "2017-09-11T00:00:00.000",
+  "modified_date": "2026-06-04T14:15:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.75277,
+    30.288534
+   ]
+  }
+ },
+ {
+  "detector_id": "5748",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "EASTBOUND",
+  "detector_movement": "LEFT TURN, THRU / RIGHT TURN",
+  "location_name": " LAMAR BLVD / 24TH ST",
+  "atd_location_id": "LOC16-000535",
+  "signal_id": "108",
+  "created_date": "2017-09-11T00:00:00.000",
+  "modified_date": "2026-04-02T17:49:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.75277,
+    30.288534
+   ]
+  }
+ },
+ {
+  "detector_id": "6499",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "NORTHBOUND",
+  "detector_movement": "LEFT TURN, THRU / RIGHT TURN",
+  "location_name": " LAMAR BLVD / MARTIN LUTHER KING JR BLVD",
+  "atd_location_id": "LOC16-000545",
+  "signal_id": "110",
+  "created_date": "2018-07-10T00:00:00.000",
+  "modified_date": "2026-05-22T14:43:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.752075,
+    30.283602
+   ]
+  }
+ },
+ {
+  "detector_id": "6325",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "WESTBOUND",
+  "detector_movement": "THRU / LEFT TURN",
+  "location_name": " LAMAR BLVD / MARTIN LUTHER KING JR BLVD",
+  "atd_location_id": "LOC16-000545",
+  "signal_id": "110",
+  "created_date": "2018-02-20T00:00:00.000",
+  "modified_date": "2026-05-22T14:43:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.752075,
+    30.283602
+   ]
+  }
+ },
+ {
+  "detector_id": "6500",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "SOUTHBOUND",
+  "detector_movement": "LEFT TURN, THRU / RIGHT TURN",
+  "location_name": " LAMAR BLVD / MARTIN LUTHER KING JR BLVD",
+  "atd_location_id": "LOC16-000545",
+  "signal_id": "110",
+  "created_date": "2018-07-10T00:00:00.000",
+  "modified_date": "2026-05-22T14:43:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.752075,
+    30.283602
+   ]
+  }
+ },
+ {
+  "detector_id": "44",
+  "detector_type": "LOOP",
+  "detector_status": "OK",
+  "detector_direction": "WESTBOUND",
+  "detector_movement": "THRU / RIGHT TURN",
+  "location_name": " LAMAR BLVD / MARTIN LUTHER KING JR BLVD",
+  "atd_location_id": "LOC16-000545",
+  "signal_id": "110",
+  "modified_date": "2023-12-22T14:37:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.752075,
+    30.283602
+   ]
+  }
+ },
+ {
+  "detector_id": "42",
+  "detector_type": "LOOP",
+  "detector_status": "OK",
+  "detector_direction": "WESTBOUND",
+  "detector_movement": "LEFT TURN",
+  "location_name": " LAMAR BLVD / MARTIN LUTHER KING JR BLVD",
+  "atd_location_id": "LOC16-000545",
+  "signal_id": "110",
+  "modified_date": "2023-12-22T14:36:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.752075,
+    30.283602
+   ]
+  }
+ },
+ {
+  "detector_id": "7442",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "WESTBOUND",
+  "detector_movement": "THRU / RIGHT TURN",
+  "location_name": " 6TH ST / LAMAR BLVD",
+  "atd_location_id": "LOC16-000585",
+  "signal_id": "118",
+  "created_date": "2022-03-18T00:00:00.000",
+  "modified_date": "2026-07-14T15:58:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.753967,
+    30.271538
+   ]
+  }
+ },
+ {
+  "detector_id": "6490",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "NORTHBOUND",
+  "detector_movement": "LEFT TURN, THRU ONLY",
+  "location_name": " 6TH ST / LAMAR BLVD",
+  "atd_location_id": "LOC16-000585",
+  "signal_id": "118",
+  "created_date": "2018-07-10T00:00:00.000",
+  "modified_date": "2026-07-14T15:57:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.753967,
+    30.271538
+   ]
+  }
+ },
+ {
+  "detector_id": "6491",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "SOUTHBOUND",
+  "detector_movement": "THRU ONLY",
+  "location_name": " 6TH ST / LAMAR BLVD",
+  "atd_location_id": "LOC16-000585",
+  "signal_id": "118",
+  "created_date": "2018-07-10T00:00:00.000",
+  "modified_date": "2026-07-14T15:58:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.753967,
+    30.271538
+   ]
+  }
+ },
+ {
+  "detector_id": "9944",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "EASTBOUND",
+  "detector_movement": "STOP BAR",
+  "location_name": " LAMAR BLVD / BARTON SPRINGS RD",
+  "atd_location_id": "LOC16-000600",
+  "signal_id": "121",
+  "created_date": "2025-12-08T00:00:00.000",
+  "modified_date": "2026-07-27T19:34:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.758522,
+    30.260862
+   ]
+  }
+ },
+ {
+  "detector_id": "9943",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "WESTBOUND",
+  "detector_movement": "STOP BAR",
+  "location_name": " LAMAR BLVD / BARTON SPRINGS RD",
+  "atd_location_id": "LOC16-000600",
+  "signal_id": "121",
+  "created_date": "2025-12-08T00:00:00.000",
+  "modified_date": "2026-07-27T19:34:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.758522,
+    30.260862
+   ]
+  }
+ },
+ {
+  "detector_id": "9945",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "SOUTHBOUND",
+  "detector_movement": "STOP BAR",
+  "location_name": " LAMAR BLVD / BARTON SPRINGS RD",
+  "atd_location_id": "LOC16-000600",
+  "signal_id": "121",
+  "created_date": "2025-12-08T00:00:00.000",
+  "modified_date": "2026-07-27T19:35:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.758522,
+    30.260862
+   ]
+  }
+ },
+ {
+  "detector_id": "9942",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "NORTHBOUND",
+  "detector_movement": "STOP BAR",
+  "location_name": " LAMAR BLVD / BARTON SPRINGS RD",
+  "atd_location_id": "LOC16-000600",
+  "signal_id": "121",
+  "created_date": "2025-12-08T00:00:00.000",
+  "modified_date": "2026-07-27T19:34:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.758522,
+    30.260862
+   ]
+  }
+ },
+ {
+  "detector_id": "10351",
+  "detector_type": "CURRUX",
+  "detector_status": "OK",
+  "detector_direction": "NORTHBOUND",
+  "detector_movement": "BICYCLE, THRU / RIGHT TURN",
+  "location_name": " LAMAR BLVD / OLTORF ST",
+  "atd_location_id": "LOC16-000610",
+  "signal_id": "123",
+  "created_date": "2026-05-14T00:00:00.000",
+  "modified_date": "2026-05-19T13:01:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.769951,
+    30.248413
+   ]
+  }
+ },
+ {
+  "detector_id": "10371",
+  "detector_type": "CURRUX",
+  "detector_status": "OK",
+  "detector_direction": "SOUTHBOUND",
+  "detector_movement": "LEFT TURN, THRU ONLY",
+  "location_name": " LAMAR BLVD / OLTORF ST",
+  "atd_location_id": "LOC16-000610",
+  "signal_id": "123",
+  "created_date": "2026-05-19T00:00:00.000",
+  "modified_date": "2026-05-19T13:01:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.769951,
+    30.248413
+   ]
+  }
+ },
+ {
+  "detector_id": "10372",
+  "detector_type": "CURRUX",
+  "detector_status": "OK",
+  "detector_direction": "WESTBOUND",
+  "detector_movement": "LEFT TURN, RIGHT TURN",
+  "location_name": " LAMAR BLVD / OLTORF ST",
+  "atd_location_id": "LOC16-000610",
+  "signal_id": "123",
+  "created_date": "2026-05-19T00:00:00.000",
+  "modified_date": "2026-05-19T13:01:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.769951,
+    30.248413
+   ]
+  }
+ },
+ {
+  "detector_id": "6797",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "WESTBOUND",
+  "detector_movement": "THRU / LEFT TURN",
+  "location_name": " LAMAR BLVD / MENCHACA RD (Barton Skwy)",
+  "atd_location_id": "LOC16-000620",
+  "signal_id": "125",
+  "created_date": "2019-04-02T00:00:00.000",
+  "modified_date": "2026-07-14T18:07:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.781395,
+    30.244257
+   ]
+  }
+ },
+ {
+  "detector_id": "5679",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "NORTHBOUND",
+  "detector_movement": "THRU / LEFT TURN",
+  "location_name": " LAMAR BLVD / MENCHACA RD (Barton Skwy)",
+  "atd_location_id": "LOC16-000620",
+  "signal_id": "125",
+  "created_date": "2017-09-11T00:00:00.000",
+  "modified_date": "2026-07-14T18:13:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.781395,
+    30.244257
+   ]
+  }
+ },
+ {
+  "detector_id": "5680",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "SOUTHBOUND",
+  "detector_movement": "THRU / RIGHT TURN, LEFT TURN",
+  "location_name": " LAMAR BLVD / MENCHACA RD (Barton Skwy)",
+  "atd_location_id": "LOC16-000620",
+  "signal_id": "125",
+  "created_date": "2017-09-11T00:00:00.000",
+  "modified_date": "2026-07-14T18:26:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.781395,
+    30.244257
+   ]
+  }
+ },
+ {
+  "detector_id": "6798",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "EASTBOUND",
+  "detector_movement": "THRU / LEFT TURN, THRU ONLY",
+  "location_name": " LAMAR BLVD / MENCHACA RD (Barton Skwy)",
+  "atd_location_id": "LOC16-000620",
+  "signal_id": "125",
+  "created_date": "2019-04-02T00:00:00.000",
+  "modified_date": "2026-07-14T18:06:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.781395,
+    30.244257
+   ]
+  }
+ },
+ {
+  "detector_id": "5681",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "WESTBOUND",
+  "detector_movement": "THRU / RIGHT TURN",
+  "location_name": " LAMAR BLVD / MENCHACA RD (Barton Skwy)",
+  "atd_location_id": "LOC16-000620",
+  "signal_id": "125",
+  "created_date": "2017-09-11T00:00:00.000",
+  "modified_date": "2026-07-14T18:07:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.781395,
+    30.244257
+   ]
+  }
+ },
+ {
+  "detector_id": "8915",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "SOUTHBOUND",
+  "detector_movement": "THRU ONLY",
+  "location_name": " LAMAR BLVD / MENCHACA RD (Barton Skwy)",
+  "atd_location_id": "LOC16-000620",
+  "signal_id": "125",
+  "created_date": "2024-07-09T00:00:00.000",
+  "modified_date": "2026-07-14T18:19:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.781395,
+    30.244257
+   ]
+  }
+ },
+ {
+  "detector_id": "8916",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "WESTBOUND",
+  "detector_movement": "RIGHT TURN",
+  "location_name": " LAMAR BLVD / MENCHACA RD (Barton Skwy)",
+  "atd_location_id": "LOC16-000620",
+  "signal_id": "125",
+  "created_date": "2024-07-10T00:00:00.000",
+  "modified_date": "2026-07-14T18:29:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.781395,
+    30.244257
+   ]
+  }
+ },
+ {
+  "detector_id": "559",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "NORTHBOUND",
+  "detector_movement": "THRU / RIGHT TURN",
+  "location_name": " LAMAR BLVD / 51ST ST",
+  "atd_location_id": "LOC16-000010",
+  "signal_id": "3",
+  "modified_date": "2026-09-17T14:23:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.73082,
+    30.31877
+   ]
+  }
+ },
+ {
+  "detector_id": "5683",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "EASTBOUND",
+  "detector_movement": "LEFT TURN, THRU / RIGHT TURN",
+  "location_name": " LAMAR BLVD / 51ST ST",
+  "atd_location_id": "LOC16-000010",
+  "signal_id": "3",
+  "created_date": "2017-09-11T00:00:00.000",
+  "modified_date": "2026-04-21T15:06:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.73082,
+    30.31877
+   ]
+  }
+ },
+ {
+  "detector_id": "5684",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "WESTBOUND",
+  "detector_movement": "LEFT TURN, THRU / RIGHT TURN",
+  "location_name": " LAMAR BLVD / 51ST ST",
+  "atd_location_id": "LOC16-000010",
+  "signal_id": "3",
+  "created_date": "2017-09-11T00:00:00.000",
+  "modified_date": "2026-04-21T15:06:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.73082,
+    30.31877
+   ]
+  }
+ },
+ {
+  "detector_id": "562",
+  "detector_type": "VIDEO",
+  "detector_status": "OK",
+  "detector_direction": "SOUTHBOUND",
+  "detector_movement": "LEFT TURN",
+  "location_name": " LAMAR BLVD / 51ST ST",
+  "atd_location_id": "LOC16-000010",
+  "signal_id": "3",
+  "modified_date": "2026-09-17T14:24:00.000Z",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.73082,
+    30.31877
+   ]
+  }
+ }
+]

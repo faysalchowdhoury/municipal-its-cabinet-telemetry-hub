@@ -1,0 +1,16 @@
+[theme]
+base = "dark"
+primaryColor = "#338ced"
+backgroundColor = "#0b0b0b"
+secondaryBackgroundColor = "#191919"
+textColor = "#efefef"
+
+[server]
+# Local only. There is no authentication, so do not expose this to a network.
+address = "localhost"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

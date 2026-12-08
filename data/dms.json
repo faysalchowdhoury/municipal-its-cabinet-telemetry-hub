@@ -1,0 +1,74 @@
+[
+ {
+  "atd_location_id": "LOC16-006210",
+  "dms_id": "13",
+  "dms_direction": "NORTHBOUND",
+  "dms_status": "TURNED_ON",
+  "modified_date": "2023-08-07T16:21:00.000Z",
+  "created_date": "2017-08-29T05:00:00.000Z",
+  "message_time": "2026-10-12T04:20:00.000Z",
+  "location_name": " LAMAR BLVD / DICKSON DR",
+  "id": "59a59280e0694041381e069b",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.779913,
+    30.245348
+   ]
+  }
+ },
+ {
+  "atd_location_id": "LOC17-010530",
+  "dms_id": "7",
+  "dms_direction": "SOUTHBOUND",
+  "dms_status": "TURNED_ON",
+  "modified_date": "2023-08-07T16:21:00.000Z",
+  "created_date": "2017-08-29T05:00:00.000Z",
+  "message_time": "2020-10-23T05:38:00.000Z",
+  "location_name": "4814 BLK N LAMAR BLVD",
+  "id": "59a58e0c2ec2693eedbf5598",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.731816,
+    30.31727
+   ]
+  }
+ },
+ {
+  "atd_location_id": "LOC17-010525",
+  "dms_id": "6",
+  "dms_direction": "SOUTHBOUND",
+  "dms_status": "TURNED_ON",
+  "modified_date": "2023-08-07T16:21:00.000Z",
+  "created_date": "2017-08-29T05:00:00.000Z",
+  "message_time": "2026-10-12T04:20:00.000Z",
+  "location_name": "2000 BLK N LAMAR BLVD",
+  "id": "59a58ca6a95f082db6b9a058",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.753302,
+    30.286562
+   ]
+  }
+ },
+ {
+  "atd_location_id": "LOC17-010420",
+  "dms_id": "5",
+  "dms_direction": "NORTHBOUND",
+  "dms_status": "TURNED_ON",
+  "modified_date": "2023-08-07T16:21:00.000Z",
+  "created_date": "2017-08-29T05:00:00.000Z",
+  "message_time": "2025-03-17T21:20:00.000Z",
+  "location_name": " LAMAR BLVD / N LAMAR SB TO W 15TH RAMP",
+  "id": "59a58c1d2fab923f6b205f4e",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.750472,
+    30.279604
+   ]
+  }
+ }
+]

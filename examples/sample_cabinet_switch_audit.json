@@ -1,0 +1,61 @@
+{
+  "fixture_notice": "Invented values for testing the import parser and audit rules. Not from any real cabinet or network.",
+  "switches": [
+    {
+      "switch_id": "SAMPLE-SW-PASS",
+      "cabinet_id": "SAMPLE-CABINET-A",
+      "mgmt_ip": "192.0.2.11",
+      "poe_budget_w": 120,
+      "temp_c": 31.5,
+      "door_open": false,
+      "telnet_enabled": false,
+      "http_enabled": false,
+      "snmp_sessions": [
+        {"source_ip": "192.0.2.200", "version": "v3", "security_level": "authPriv"}
+      ],
+      "ports": [
+        {"name": "Gi1/1", "role": "signal_controller", "vlan": 10, "admin_up": true, "link_up": true, "dot1x_state": "authorized", "poe_watts": 0, "traffic_mbps": 0.4},
+        {"name": "Gi1/2", "role": "cctv", "vlan": 30, "admin_up": true, "link_up": true, "dot1x_state": "authorized", "poe_watts": 22.5, "traffic_mbps": 4.2},
+        {"name": "Gi1/3", "role": "radar_detector", "vlan": 30, "admin_up": true, "link_up": true, "dot1x_state": "authorized", "poe_watts": 14, "traffic_mbps": 0.8},
+        {"name": "Gi1/4", "role": "management", "vlan": 99, "admin_up": true, "link_up": true, "dot1x_state": "authorized", "poe_watts": 0, "traffic_mbps": 0.1},
+        {"name": "Gi1/5", "role": "unused", "admin_up": false, "link_up": false}
+      ],
+      "uplinks": [
+        {"port": "Gi1/9", "neighbor": "SAMPLE-CORE", "link_up": true, "tx_dbm": -6.0, "rx_dbm": -11.2, "latency_ms": 0.9, "rstp_role": "root", "rstp_state": "forwarding"},
+        {"port": "Gi1/10", "neighbor": "SAMPLE-SW-FAIL", "link_up": true, "tx_dbm": -6.1, "rx_dbm": -11.8, "latency_ms": 1.0, "rstp_role": "designated", "rstp_state": "forwarding"}
+      ]
+    },
+    {
+      "switch_id": "SAMPLE-SW-FAIL",
+      "cabinet_id": "SAMPLE-CABINET-B",
+      "mgmt_ip": "192.0.2.12",
+      "poe_budget_w": 60,
+      "temp_c": 44.0,
+      "door_open": true,
+      "telnet_enabled": true,
+      "http_enabled": false,
+      "snmp_sessions": [
+        {"source_ip": "192.0.2.200", "version": "v3", "security_level": "authPriv"},
+        {"source_ip": "192.0.2.77", "version": "v2c", "security_level": "noAuthNoPriv"}
+      ],
+      "ports": [
+        {"name": "Gi1/1", "role": "vms_controller", "vlan": 30, "admin_up": true, "link_up": true, "dot1x_state": "authorized", "poe_watts": 0, "traffic_mbps": 0.5},
+        {"name": "Gi1/2", "role": "cctv", "vlan": 30, "admin_up": true, "link_up": true, "dot1x_state": "authorized", "poe_watts": 25.5, "traffic_mbps": 3.9},
+        {"name": "Gi1/3", "role": "cctv", "vlan": 30, "admin_up": true, "link_up": true, "dot1x_state": "authorized", "poe_watts": 25.5, "traffic_mbps": 4.1},
+        {"name": "Gi1/4", "role": "unused", "vlan": 99, "admin_up": true, "link_up": true, "expected_mac": "02:00:00:00:00:04", "seen_mac": "02:00:00:00:00:EE", "dot1x_state": "unauthorized", "poe_watts": 0, "traffic_mbps": 1.7}
+      ],
+      "uplinks": [
+        {"port": "Gi1/9", "neighbor": "SAMPLE-SW-PASS", "link_up": true, "tx_dbm": -6.0, "rx_dbm": -19.4, "latency_ms": 1.2, "rstp_role": "root", "rstp_state": "forwarding"},
+        {"port": "Gi1/10", "neighbor": "SAMPLE-SW-INCOMPLETE", "link_up": false, "rstp_role": "disabled", "rstp_state": "discarding"}
+      ]
+    },
+    {
+      "switch_id": "SAMPLE-SW-INCOMPLETE",
+      "cabinet_id": "SAMPLE-CABINET-C",
+      "mgmt_ip": "192.0.2.13",
+      "ports": [
+        {"name": "Gi1/1", "role": "signal_controller", "vlan": 10, "admin_up": true, "link_up": true, "dot1x_state": "authorized", "traffic_mbps": 0.3}
+      ]
+    }
+  ]
+}

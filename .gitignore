@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.tmp
+# Switch exports and audit reports describe a real network's security posture.
+*switch_export*.json
+*dts_audit_*
+.streamlit/secrets.toml

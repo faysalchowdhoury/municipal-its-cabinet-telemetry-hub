@@ -1,0 +1,225 @@
+[
+ {
+  "camera_id": "515",
+  "location_name": " LAMAR BLVD / 51ST ST",
+  "camera_status": "TURNED_ON",
+  "turn_on_date": "2017-06-29T05:00:00.000Z",
+  "camera_mfg": "Wisenet",
+  "atd_location_id": "LOC16-000010",
+  "signal_eng_area": "NORTHWEST",
+  "council_district": "7, 9",
+  "jurisdiction_label": "AUSTIN FULL PURPOSE",
+  "location_type": "ROADWAY",
+  "primary_st_block": "5000",
+  "primary_st": " LAMAR BLVD",
+  "cross_st_block": "601",
+  "cross_st": " 51ST ST",
+  "coa_intersection_id": "5158588",
+  "modified_date": "2023-11-16T22:18:00.000Z",
+  "screenshot_address": "https://cctv.austinmobility.io/image/515.jpg",
+  "funding": "None Identified",
+  "id": "59559538d8fab96123b52266",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.73082,
+    30.31877
+   ]
+  }
+ },
+ {
+  "camera_id": "89",
+  "location_name": " 38TH ST / LAMAR BLVD",
+  "camera_status": "TURNED_ON",
+  "turn_on_date": "2021-10-19T05:00:00.000Z",
+  "camera_mfg": "Wisenet",
+  "atd_location_id": "LOC16-000510",
+  "signal_eng_area": "NORTHWEST",
+  "council_district": "10, 9",
+  "jurisdiction_label": "AUSTIN FULL PURPOSE",
+  "location_type": "ROADWAY",
+  "primary_st_block": "1000",
+  "primary_st": " 38TH ST",
+  "cross_st_block": "3800",
+  "cross_st": " LAMAR BLVD",
+  "coa_intersection_id": "5156777",
+  "modified_date": "2025-06-06T16:35:00.000Z",
+  "screenshot_address": "https://cctv.austinmobility.io/image/89.jpg",
+  "funding": "None Identified",
+  "id": "582a41a05e304c982be5c53c",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.74305,
+    30.305197
+   ]
+  }
+ },
+ {
+  "camera_id": "92",
+  "location_name": " LAMAR BLVD / 24TH ST",
+  "camera_status": "TURNED_ON",
+  "camera_mfg": "Wisenet",
+  "atd_location_id": "LOC16-000535",
+  "signal_eng_area": "CENTRAL",
+  "council_district": "10, 9",
+  "jurisdiction_label": "AUSTIN FULL PURPOSE",
+  "location_type": "ROADWAY",
+  "primary_st_block": "2300",
+  "primary_st": " LAMAR BLVD",
+  "cross_st_block": "1301",
+  "cross_st": " 24TH ST",
+  "coa_intersection_id": "5155404",
+  "modified_date": "2023-10-27T14:53:00.000Z",
+  "screenshot_address": "https://cctv.austinmobility.io/image/92.jpg",
+  "funding": "None Identified",
+  "id": "582a41a05e304c982be5c536",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.75277,
+    30.288534
+   ]
+  }
+ },
+ {
+  "camera_id": "93",
+  "location_name": " LAMAR BLVD / MARTIN LUTHER KING JR BLVD",
+  "camera_status": "TURNED_ON",
+  "camera_mfg": "Wisenet",
+  "atd_location_id": "LOC16-000545",
+  "signal_eng_area": "CENTRAL",
+  "council_district": "10, 9",
+  "jurisdiction_label": "AUSTIN FULL PURPOSE",
+  "location_type": "ROADWAY",
+  "primary_st_block": "1900",
+  "primary_st": " LAMAR BLVD",
+  "cross_st_block": "1109",
+  "cross_st": " MARTIN LUTHER KING JR BLVD",
+  "coa_intersection_id": "5155501",
+  "modified_date": "2023-11-08T21:38:00.000Z",
+  "screenshot_address": "https://cctv.austinmobility.io/image/93.jpg",
+  "funding": "None Identified",
+  "id": "582a41a05e304c982be5c534",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.752075,
+    30.283602
+   ]
+  }
+ },
+ {
+  "camera_id": "95",
+  "location_name": " 6TH ST / LAMAR BLVD",
+  "camera_status": "TURNED_ON",
+  "turn_on_date": "2020-03-23T05:00:00.000Z",
+  "camera_mfg": "Wisenet",
+  "atd_location_id": "LOC16-000585",
+  "signal_eng_area": "CENTRAL",
+  "council_district": "9",
+  "jurisdiction_label": "AUSTIN FULL PURPOSE",
+  "location_type": "ROADWAY",
+  "primary_st_block": "900",
+  "primary_st": " 6TH ST",
+  "cross_st_block": "500",
+  "cross_st": " LAMAR BLVD",
+  "coa_intersection_id": "5155322",
+  "modified_date": "2023-10-05T18:03:00.000Z",
+  "screenshot_address": "https://cctv.austinmobility.io/image/95.jpg",
+  "funding": "None Identified",
+  "id": "582a41a05e304c982be5c530",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.753967,
+    30.271538
+   ]
+  }
+ },
+ {
+  "camera_id": "100",
+  "location_name": " LAMAR BLVD / BARTON SPRINGS RD",
+  "camera_status": "TURNED_ON",
+  "turn_on_date": "2017-06-27T05:00:00.000Z",
+  "camera_mfg": "Wisenet",
+  "atd_location_id": "LOC16-000600",
+  "signal_eng_area": "CENTRAL",
+  "council_district": "9",
+  "jurisdiction_label": "AUSTIN FULL PURPOSE",
+  "location_type": "ROADWAY",
+  "primary_st_block": "419",
+  "primary_st": " LAMAR BLVD",
+  "cross_st_block": "1301",
+  "cross_st": " BARTON SPRINGS RD",
+  "coa_intersection_id": "5154798",
+  "modified_date": "2025-08-13T15:47:00.000Z",
+  "screenshot_address": "https://cctv.austinmobility.io/image/100.jpg",
+  "funding": "None Identified",
+  "id": "582a41a05e304c982be5c526",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.758522,
+    30.260862
+   ]
+  }
+ },
+ {
+  "camera_id": "98",
+  "location_name": " LAMAR BLVD / OLTORF ST",
+  "camera_status": "TURNED_ON",
+  "turn_on_date": "2021-03-04T06:00:00.000Z",
+  "camera_mfg": "Wisenet",
+  "atd_location_id": "LOC16-000610",
+  "signal_eng_area": "SOUTH",
+  "council_district": "5, 9",
+  "jurisdiction_label": "AUSTIN FULL PURPOSE",
+  "location_type": "ROADWAY",
+  "primary_st_block": "2059",
+  "primary_st": " LAMAR BLVD",
+  "cross_st_block": "1401",
+  "cross_st": " OLTORF ST",
+  "coa_intersection_id": "5153332",
+  "modified_date": "2026-05-08T17:48:00.000Z",
+  "screenshot_address": "https://cctv.austinmobility.io/image/98.jpg",
+  "funding": "None Identified",
+  "id": "582a41a05e304c982be5c52a",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.769951,
+    30.248413
+   ]
+  }
+ },
+ {
+  "camera_id": "758",
+  "location_name": " LAMAR BLVD / MENCHACA RD (Barton Skwy)",
+  "camera_status": "TURNED_ON",
+  "turn_on_date": "2019-09-17T05:00:00.000Z",
+  "camera_mfg": "Advidia",
+  "atd_location_id": "LOC16-000620",
+  "landmark": "Barton Skwy",
+  "signal_eng_area": "SOUTH",
+  "council_district": "5",
+  "jurisdiction_label": "AUSTIN FULL PURPOSE",
+  "location_type": "ROADWAY",
+  "primary_st_block": "2800",
+  "primary_st": " LAMAR BLVD",
+  "cross_st_block": "2801",
+  "cross_st": " MENCHACA RD",
+  "coa_intersection_id": "5152101",
+  "modified_date": "2024-08-26T12:21:00.000Z",
+  "screenshot_address": "https://cctv.austinmobility.io/image/758.jpg",
+  "funding": "None Identified",
+  "id": "5d812a881a123a001034e087",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -97.781395,
+    30.244257
+   ]
+  }
+ }
+]

@@ -1,0 +1,84 @@
+{
+  "files": {
+    "signals.json": {
+      "dataset": "p53x-x73x",
+      "source": "https://data.austintexas.gov/d/p53x-x73x",
+      "query": {
+        "where": "signal_id in('125','123','121','118','110','108','103','3')"
+      },
+      "rows": 8,
+      "retrieved_utc": "2026-12-08T17:46:12+00:00"
+    },
+    "dms.json": {
+      "dataset": "4r2j-b4rx",
+      "source": "https://data.austintexas.gov/d/4r2j-b4rx",
+      "query": {
+        "where": "dms_id in('13','5','6','7')"
+      },
+      "rows": 4,
+      "retrieved_utc": "2026-12-08T17:46:12+00:00"
+    },
+    "signal_status.json": {
+      "dataset": "5zpr-dehc",
+      "source": "https://data.austintexas.gov/d/5zpr-dehc",
+      "query": {
+        "where": "signal_id in('125','123','121','118','110','108','103','3')"
+      },
+      "rows": 1,
+      "retrieved_utc": "2026-12-08T17:46:12+00:00"
+    },
+    "cameras.json": {
+      "dataset": "b4k4-adkb",
+      "source": "https://data.austintexas.gov/d/b4k4-adkb",
+      "query": {
+        "where": "atd_location_id in('LOC16-000010','LOC16-000510','LOC16-000535','LOC16-000545','LOC16-000585','LOC16-000600','LOC16-000610','LOC16-000620') and camera_status='TURNED_ON'"
+      },
+      "rows": 8,
+      "retrieved_utc": "2026-12-08T17:46:12+00:00"
+    },
+    "detectors.json": {
+      "dataset": "qpuw-8eeb",
+      "source": "https://data.austintexas.gov/d/qpuw-8eeb",
+      "query": {
+        "where": "signal_id in('125','123','121','118','110','108','103','3')"
+      },
+      "rows": 34,
+      "retrieved_utc": "2026-12-08T17:46:12+00:00"
+    },
+    "device_log.json": {
+      "dataset": "pj7k-98z2",
+      "source": "https://data.austintexas.gov/d/pj7k-98z2",
+      "query": {
+        "select": "device_id,device_type,location_id,signal_id,timestamp,status_desc,delay",
+        "where": "location_id in('LOC16-000010','LOC16-000510','LOC16-000535','LOC16-000545','LOC16-000585','LOC16-000600','LOC16-000610','LOC16-000620','LOC16-006210','LOC17-010530','LOC17-010525','LOC17-010420') and timestamp>'2026-11-08T00:00:00'",
+        "order": "timestamp"
+      },
+      "rows": 1395,
+      "retrieved_utc": "2026-12-08T17:46:12+00:00"
+    },
+    "radar_counts.csv.gz": {
+      "dataset": "i626-g7ub",
+      "source": "https://data.austintexas.gov/d/i626-g7ub",
+      "query": {
+        "select": "int_id,year,month,day,hour,minute,count(*) as lanes,sum(volume) as total_volume,sum(speed*volume) as speed_volume",
+        "group": "int_id,year,month,day,hour,minute",
+        "order": "int_id,year,month,day,hour,minute",
+        "where": "int_id in('10','1','22','5','3','26') and year in (2017, 2018, 2019, 2020, 2021), one request per year"
+      },
+      "rows": 539244,
+      "retrieved_utc": "2026-12-08T17:36:00+00:00"
+    },
+    "camera_classes.csv": {
+      "dataset": "sh59-i6y9",
+      "source": "https://data.austintexas.gov/d/sh59-i6y9",
+      "query": {
+        "select": "intersection_name,month,heavy_vehicle,sum(volume) as total_volume",
+        "where": "intersection_name like '%LAMAR%' and year=2019",
+        "group": "intersection_name,month,heavy_vehicle",
+        "order": "intersection_name,month,heavy_vehicle"
+      },
+      "rows": 34,
+      "retrieved_utc": "2026-12-08T17:36:00+00:00"
+    }
+  }
+}
